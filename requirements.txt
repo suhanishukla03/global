@@ -4,4 +4,3 @@ plotly
 seaborn
 pillow
 numpy
-base64
